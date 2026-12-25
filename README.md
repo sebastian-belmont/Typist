@@ -6,7 +6,7 @@ Types out text as real keystrokes, for places that block pasting. Paste your tex
 
 Made for Linux Mint, and should work on any Linux desktop running X11. Free and open source.
 
-![Typist window](screenshot.png)
+![Typist window](typist-demo.gif)
 
 ## Features
 
